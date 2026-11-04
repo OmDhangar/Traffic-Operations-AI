@@ -1,0 +1,78 @@
+[
+  {
+    "id": "LIVE_INC_10001",
+    "event_type": "planned",
+    "event_cause": "vip_movement",
+    "corridor": "Mysore Road",
+    "police_station": "Kengeri",
+    "latitude": 12.9105,
+    "longitude": 77.4820,
+    "requires_road_closure": "TRUE",
+    "start_datetime": "2026-11-04 18:30:00.000+00",
+    "priority": "High",
+    "description": "High-priority VIP motorcade passing along Mysore Road towards ring road junction.",
+    "veh_type": "motorcade",
+    "veh_no": "VIP-GOV-01"
+  },
+  {
+    "id": "LIVE_INC_10002",
+    "event_type": "unplanned",
+    "event_cause": "vehicle_breakdown",
+    "corridor": "ORR East 1",
+    "police_station": "HSR Layout",
+    "latitude": 12.9231,
+    "longitude": 77.6472,
+    "requires_road_closure": "FALSE",
+    "start_datetime": "2026-11-04 18:45:12.000+00",
+    "priority": "Low",
+    "description": "Heavy commercial trailer engine failure obstructing lane 2.",
+    "veh_type": "heavy_vehicle",
+    "veh_no": "KA-01-AB-1234"
+  },
+  {
+    "id": "LIVE_INC_10003",
+    "event_type": "planned",
+    "event_cause": "procession",
+    "corridor": "Central Silk Board",
+    "police_station": "Madiwala",
+    "latitude": 12.9174,
+    "longitude": 77.6231,
+    "requires_road_closure": "TRUE",
+    "start_datetime": "2026-11-04 19:00:00.000+00",
+    "priority": "Medium",
+    "description": "Annual community festival procession occupying service roads.",
+    "veh_type": "pedestrian_crowd",
+    "veh_no": "N/A"
+  },
+  {
+    "id": "LIVE_INC_10004",
+    "event_type": "unplanned",
+    "event_cause": "water_logging",
+    "corridor": "Bellary Road",
+    "police_station": "Hebbal",
+    "latitude": 13.0381,
+    "longitude": 77.5891,
+    "requires_road_closure": "FALSE",
+    "start_datetime": "2026-11-04 19:15:30.000+00",
+    "priority": "High",
+    "description": "Monsoon underpass flash flooding reducing traffic to single file.",
+    "veh_type": "environmental",
+    "veh_no": "N/A"
+  },
+  {
+    "id": "LIVE_INC_10005",
+    "event_type": "unplanned",
+    "event_cause": "accident",
+    "corridor": "Tumkur Road",
+    "police_station": "Peenya",
+    "latitude": 13.0321,
+    "longitude": 77.5140,
+    "requires_road_closure": "TRUE",
+    "start_datetime": "2026-11-04 19:22:00.000+00",
+    "priority": "High",
+    "description": "Multi-vehicle collision blocking two outbound express lanes.",
+    "veh_type": "lcv",
+    "veh_no": "KA-04-E-9988"
+  }
+]
+
